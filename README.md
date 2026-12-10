@@ -36,9 +36,18 @@ A Claude Code hook runs by itself at a set moment, so it holds where a written r
 |---|---|
 | [skill-trigger-test](tools/skill-trigger-test) | Tests whether a Claude skill's description would make it load, against saved requests or the words you really type. |
 
+## Standards
+
+A standard is a set of written rules for how Claude writes and works. Each one is a Claude skill plus a short file you can import from your `CLAUDE.md`, so it stays on in every session. Text only, no scripts.
+
+| Standard | What it does |
+|---|---|
+| [plain-writing](standards/plain-writing) | Stops text from sounding like AI: a checklist of the words, sentence shapes and formatting habits that make writing read as machine-written, with the plain replacement for each. For emails, posts and reports. |
+| [reader-and-browser](standards/reader-and-browser) | Short answers in whole, plain sentences for a busy reader who is not technical or reads English as a second language. In the browser, Claude closes every tab it opened and stops before any click that cannot be undone. |
+
 ## Coming next
 
-Mods for the Claude Code app (`mods/`), more standalone tools (`tools/`) and writing standards (`standards/`). Each folder fills as items are cleaned up and tested.
+Mods for the Claude Code app (`mods/`) and more standalone tools (`tools/`). Each folder fills as items are cleaned up and tested.
 
 ## Install
 

@@ -79,6 +79,16 @@
       "name": "skill-trigger-test",
       "source": "./tools/skill-trigger-test",
       "description": "Tests whether a skill's description would make it load."
+    },
+    {
+      "name": "plain-writing",
+      "source": "./standards/plain-writing",
+      "description": "A writing standard: the habits that make text read as machine-written, with the plain replacement for each."
+    },
+    {
+      "name": "reader-and-browser",
+      "source": "./standards/reader-and-browser",
+      "description": "Short answers in whole plain sentences, and browser habits: close your tabs, stop before a click that cannot be undone."
     }
   ]
 }

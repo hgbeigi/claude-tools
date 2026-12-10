@@ -1,0 +1,21 @@
+{
+  "name": "reader-and-browser",
+  "version": "0.1.0",
+  "description": "House rules for Claude: short answers in whole plain sentences for a busy, non-technical or second-language reader, and browser habits (read without asking, close your tabs, stop before a click that cannot be undone).",
+  "author": {
+    "name": "Hadi Beigi"
+  },
+  "license": "MIT",
+  "keywords": [
+    "writing",
+    "concise",
+    "browser",
+    "accessibility",
+    "standards"
+  ],
+  "homepage": "https://github.com/hgbeigi/claude-tools/tree/main/standards/reader-and-browser",
+  "repository": "https://github.com/hgbeigi/claude-tools",
+  "documentationUrl": "https://github.com/hgbeigi/claude-tools/blob/main/standards/reader-and-browser/skills/reader-and-browser/SKILL.md",
+  "supportUrl": "https://github.com/hgbeigi/claude-tools/issues",
+  "privacyPolicyUrl": "https://github.com/hgbeigi/claude-tools/blob/main/PRIVACY.md"
+}
