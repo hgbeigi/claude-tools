@@ -1,6 +1,6 @@
 ---
 name: session-close
-description: Ends a session so the next one can pick up without the old conversation. Use when the user says "close the session", "wrap up", "we're done", "handoff", "hand off", "write a prompt for a new session", "save where we are", or "commit and push".
+description: Ends a session so the next one can pick up without the old conversation. Writes the notes and a handoff, and in a git project commits and pushes this session's files. Use when the user says "close the session", "wrap up", "we're done", "handoff", "hand off", "write a prompt for a new session", "save where we are", or "commit and push".
 ---
 
 # Session close
@@ -19,7 +19,7 @@ Goal: the next session starts from files, not from this conversation. The notes 
 - Run `git status --short`. Stage only the files this session changed, by name. Never `git add -A` or `git add .`.
 - Other changed files may belong to another session. Leave them and name them.
 - Write a plain message saying what changed.
-- Push if the project uses a remote. Then read back: `git log -1 --name-only` and `git status -sb`.
+- Push if the project uses a remote, unless the user said not to. Then read back: `git log -1 --name-only` and `git status -sb`.
 - The reply names the commit's short ID and says whether anything is left unpushed. No ID, no claim of "committed" or "pushed".
 
 If the project does not use git, skip this part and say so.

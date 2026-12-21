@@ -13,7 +13,7 @@ I manage civil engineering projects and build apps and tools with AI, for work a
 | [correction-to-skill](skills/correction-to-skill) | When you correct Claude, it drafts a dated rule for the file that caused the mistake, shows you the text, and saves it once you say yes. |
 | [review-gate](skills/review-gate) | Before you call work done: a second reader that cannot edit checks it against five fixed conditions. Includes the reviewer agent. |
 | [delegation-kit](skills/delegation-kit) | How to brief a helper agent so it finishes without coming back to ask, and the report it hands back. |
-| [session-close](skills/session-close) | Ends a session with notes and a handoff, so the next session picks up without reading the old one. |
+| [session-close](skills/session-close) | Ends a session with notes, a handoff, and a commit and push in a git project, so the next session picks up without reading the old one. |
 | [check-the-record-first](skills/check-the-record-first) | Claude searches your own files before it tells you a fact or asks you a question. |
 | [known-limits](skills/known-limits) | One list of what your tools cannot do and the route that works, read before anyone says "impossible". |
 | [due-dates](skills/due-dates) | Lists what is overdue, due in 30 days and due in 90 days from the dates in your own markdown notes, and shows the items that have no date yet. |
@@ -78,7 +78,7 @@ The scripts need Python 3.8 or later and its standard library. Only docs-to-mark
 
 ## What these skills do not do
 
-- They send nothing anywhere. The subscription audit reads CSV files on your computer and writes one CSV file back.
+- They send nothing to the author. Session Close pushes a commit to your own remote, and the research and plan tools read web pages through Claude. The rest work on files on your computer.
 - They never log in to a bank or fill in a form.
 - They are not financial, legal or security advice. Check what they find against your own statements.
 
