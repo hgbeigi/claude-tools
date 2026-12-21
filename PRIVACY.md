@@ -1,6 +1,6 @@
 # Privacy
 
-Last updated: 5 November 2026.
+Last updated: 20 December 2026.
 
 These plugins run inside Claude Code on your own computer. The author runs no server and collects nothing.
 
