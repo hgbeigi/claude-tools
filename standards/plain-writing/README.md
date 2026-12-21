@@ -2,7 +2,7 @@
 
 A writing standard for Claude: a checklist of the habits that make text read as machine-written (AI writing tells), in five layers, with the plain replacement for each. Claude reads it before it writes or edits an email, a post or a report for you.
 
-It comes in two forms. The skill loads when you ask for a rewrite or a check. The short file `plain-writing.md` stays on in every session when you import it from your `CLAUDE.md`.
+It comes in two forms. The skill loads when you ask for a rewrite or a check. The short file `plain-writing.md` is for people who want the rules in every session; copy its text into your project's instruction file.
 
 ## Try it
 
@@ -14,25 +14,10 @@ It comes in two forms. The skill loads when you ask for a rewrite or a check. Th
 
 `examples/before-after.md` holds one made-up email before and after the check, with each change named.
 
-## Keep it on in every session
-
-Copy `plain-writing.md` into your project and add one line to your `CLAUDE.md`:
-
-```
-@plain-writing.md
-```
-
 ## What it does not do
 
 - It does not detect who wrote a text, and it is not a way around detection tools. It is a style check for your own writing.
 - It does not replace your voice. If you have samples of your own writing, give them to Claude as well.
-
-## Install
-
-```
-/plugin marketplace add hgbeigi/claude-tools
-/plugin install plain-writing@hgbeigi-tools
-```
 
 ## Credit
 

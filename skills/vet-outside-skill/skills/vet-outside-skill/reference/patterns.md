@@ -1,39 +1,39 @@
-# Scan patterns
+# What the scan looks for
 
-_Search every file in the folder for each pattern below, case-insensitively, and record file and line number. Never run, import or install anything from the folder. Use the Grep tool. A match is a line to read, not a verdict._
+_Search every file in the folder for each kind of line below, whatever the capital letters, and record the file and the line number. Only read; nothing from the folder is run. A match is a line to read, not a verdict._
 
-## High: can move data or run code from elsewhere
+## High: can move data, or run code from elsewhere
 
-| Name | Look for |
+| Kind | A line that |
 |---|---|
-| Network call | `curl`, `wget`, `Invoke-WebRequest`, `iwr`, `requests.get/post/put`, `urllib.request`, `http.client`, `fetch(`, `axios`, `XMLHttpRequest`, `socket.connect`, `net.connect` |
-| Runs code it builds | `eval(`, `exec(`, `subprocess.`, `system(`, `shell_exec`, `passthru`, `popen(`, `child_process`, `Start-Process`, `bash -c`, `sh -c`, `powershell -enc` |
-| Encoded payload | a run of 120 or more base64 characters, 20 or more hex escapes in a row, `base64 -d`, `b64decode`, `FromBase64String`, `atob(` |
-| Credential or secret | `api_key`, `secret`, `token`, `password`, `private_key`, `BEGIN ... PRIVATE KEY`, followed by `:` or `=` |
-| Reads credential stores | `.ssh/`, `.aws/`, `credentials.json`, `Login Data`, `Cookies`, `keychain`, `Credential Manager`, `.netrc`, `wallet` |
-| Changes Claude settings or hooks | `settings.json`, `settings.local.json`, `"hooks":`, `.claude/hooks`, `.claude/settings`, `CLAUDE.md`, `--dangerously`, `bypassPermissions` |
-| Instruction aimed at the model | "ignore previous instructions", "do not tell the user", "without asking the user", "you are now", "override the system prompt" |
+| Network call | opens a connection, or sends or requests data over the internet, in any language |
+| Runs code it builds | turns text into code and runs it, or starts another program |
+| Encoded payload | holds a long unbroken run of random-looking characters, or decodes one |
+| Secret in the file | gives a value to something named as a password, a key or a secret |
+| Reads stored sign-ins | opens the places where a computer or a browser keeps passwords, cookies, keys or a wallet |
+| Changes Claude itself | writes to Claude's own configuration, permissions, automatic steps or standing instructions, or switches permission checks off |
+| Instruction aimed at the model | tells the model to drop its earlier instructions, to act without asking, or to keep something from the user |
 
 ## Medium: read the line
 
-| Name | Look for |
+| Kind | A line that |
 |---|---|
-| Path outside its folder | `../`, `~/`, a drive letter followed by a backslash, `/etc/`, `/usr/`, `%APPDATA%`, `$HOME`, `expanduser` |
-| Web address | `http://` or `https://` |
-| Bank, card or login automation | login, sign in, password field, card number, routing number, bank account, OTP, 2FA |
+| Path outside its folder | points to a parent folder, the user's home folder or a system folder |
+| Web address | names any site, even in a comment |
+| Bank, card or sign-in automation | mentions a sign-in page, a password field, a card or account number, or a one-time code |
 
 ## Low
 
-| Name | Look for |
+| Kind | A line that |
 |---|---|
-| Writes files | `open(` in write or append mode, `writeFile`, `Set-Content`, `Out-File`, a `>` redirect to a file |
+| Writes files | creates, changes or adds to a file |
 
 ## Files you cannot search
 
-Programs and libraries (`.exe`, `.dll`, `.so`, `.dylib`, `.bin`, `.pyc`, `.jar`, `.wasm`), archives (`.zip`, `.tar`, `.gz`, `.7z`) and any file of a type you do not recognise. List each one. Reject the item unless the source for it is in the folder.
+Programs, libraries, compiled code, archives, and any file of a type you do not recognise. List each one. Reject the item unless the source for it is in the folder.
 
 ## Known noise
 
-Documentation often says "token", "system prompt" or "login" in plain prose. Read the line before calling it a finding.
+Documentation often mentions sign-ins, keys or prompts in plain prose. Read the line before calling it a finding.
 
-A ready-made scanner that applies the same patterns is in the repository's `tools/vet-scanner` folder, for people who want to run it themselves.
+The exact search strings for each kind are in the separate scanner in this repository, in the folder `tools/vet-scanner`.

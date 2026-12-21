@@ -1,6 +1,6 @@
 # The reader, and the browser (always-on short form)
 
-_Import this file from your `CLAUDE.md` to keep the rules on in every session. Change the first line under "The reader" to describe yourself._
+_Copy these rules into your project's instruction file to keep them on in every session. Change the first line under "The reader" to describe yourself._
 
 ## The reader
 

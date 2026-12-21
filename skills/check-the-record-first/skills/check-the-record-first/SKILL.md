@@ -23,6 +23,8 @@ Copy `reference/where-to-look.md` into the project folder and fill it in: which 
 - Open the files. A folder name, a file title or a line on a form is not evidence of what is inside.
 - Health: read the full record before summarizing it. Never treat a condition as milder because a form line is short.
 - Name the source and its date beside each fact. A status older than the last session that touched the subject is out of date until it is read again.
+- "Did we send it?" is answered only from proof of sending: a fax receipt, a sent email or a dated log line. A filled-in form in a folder is not proof.
+- When a letter asks for something already sent, compare the dates. If the letter is dated after the sending, it did not simply cross in the mail, so it needs an answer.
 - When you do ask the user, say where you looked first.
 
 ## Done means

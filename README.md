@@ -2,7 +2,7 @@
 
 Free Claude Code skills and plugins for household paperwork and for working well with Claude: a subscription audit for bank and card CSV exports, a safety check for other people's skills, a review step before work is called done, and more. Each one installs as a Claude Code plugin, and each skill is a plain `SKILL.md` folder you can read first.
 
-I am a civil engineer, not a programmer. I run my household paperwork and side projects with Claude Code, and these are skills, hooks, mods and small tools I built for myself and used for real before cleaning them up for anyone to use. More come out as they are cleaned up.
+I manage civil engineering projects and build apps and tools with AI, for work and for my own projects. These are the skills, hooks, mods and small tools I made for my own use of Claude Code. I used each one for real before I cleaned it up for anyone to use, and more come out as they are ready.
 
 ## Skills
 
@@ -10,7 +10,7 @@ I am a civil engineer, not a programmer. I run my household paperwork and side p
 |---|---|
 | [subscription-audit](skills/subscription-audit) | Read-only, local, no login. Reads the bank and card CSV exports you download, finds every recurring charge, and gives you one list with a "still used" column. Every row is counted, so you know nothing was skipped. It never signs in to a bank and never cancels anything. |
 | [vet-outside-skill](skills/vet-outside-skill) | Before you install someone else's skill, plugin or MCP server: a scan that never runs the code, a checklist for the full read, and a written verdict. |
-| [correction-to-skill](skills/correction-to-skill) | When you correct Claude, the correction becomes a dated rule in the file that caused the mistake, so the next session does not repeat it. |
+| [correction-to-skill](skills/correction-to-skill) | When you correct Claude, it drafts a dated rule for the file that caused the mistake, shows you the text, and saves it once you say yes. |
 | [review-gate](skills/review-gate) | Before you call work done: a second reader that cannot edit checks it against five fixed conditions. Includes the reviewer agent. |
 | [delegation-kit](skills/delegation-kit) | How to brief a helper agent so it finishes without coming back to ask, and the report it hands back. |
 | [session-close](skills/session-close) | Ends a session with notes and a handoff, so the next session picks up without reading the old one. |

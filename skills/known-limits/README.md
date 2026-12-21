@@ -12,11 +12,4 @@ One register of what your tools cannot do and the route that works instead, read
 
 No sample data needed: the register starts empty and grows with your own findings.
 
-## Install
-
-```
-/plugin marketplace add hgbeigi/claude-tools
-/plugin install known-limits@hgbeigi-tools
-```
-
 Privacy: nothing is collected or sent anywhere. See [PRIVACY.md](../../PRIVACY.md).

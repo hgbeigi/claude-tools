@@ -22,17 +22,17 @@ Seen: (your dates).
 Method tried: opening a `.gdoc` or `.gsheet` file from a synced Google Drive folder with the file tools. The file is a small pointer, not the document.
 Route: read it through a Google Drive connector, or export it to Word, Excel or PDF first, or open it in the browser.
 
-## Example: read-only helper agents cannot write files
+## Example: a scanned PDF gives no text
 
 Seen: (your dates).
-Method tried: giving an Explore or Plan agent an output file. Both are read-only by design, so writing is refused.
-Route: when the result is a file, use a general-purpose agent or a named agent that can write.
+Method tried: reading the text of the PDF. The pages are pictures, so the result is empty.
+Route: look at the pages as images, or ask the sender for the original document.
 
-## Example: a run started from the command line stops at permission prompts
+## Example: a site shows its price list only after a sign-in
 
 Seen: (your dates).
-Method tried: running Claude Code without a person present (for example with `claude -p` or a scheduled task). Each step that needs approval stops the run, and folders outside the project cannot be read.
-Route: pass the folders and tools the run needs on the command line (`--add-dir` for folders, `--allowedTools` for the exact commands), and have the run write its results to a file.
+Method tried: reading the page without an account. The page loads, but the prices are missing and no message says so.
+Route: ask the user to sign in and open the page, or ask the company for the price list by email.
 
 ## Your entries
 

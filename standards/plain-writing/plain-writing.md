@@ -1,6 +1,6 @@
 # Plain writing (always-on short form)
 
-_Import this file from your `CLAUDE.md` to keep the rules on in every session. The full list is in `skills/plain-writing/reference/patterns.md`._
+_Copy these rules into your project's instruction file to keep them on in every session. The full list is in `skills/plain-writing/reference/patterns.md`._
 
 - Put the point in the first sentence. No warm-up, no praise for the question, no repeat of the question.
 - Use the short plain verb: use, help, show, build. Avoid sales words and the well-known model words (delve, leverage, seamless, robust, comprehensive, pivotal, testament).

@@ -1,6 +1,6 @@
 {
   "name": "hgbeigi-tools",
-  "description": "Claude Code skills, hooks, mods and small tools from a non-programmer who runs his household and side work with Claude. Each one was used for real before it was published.",
+  "description": "Claude Code skills, hooks, mods and small tools I built for my own work with Claude. Each one was used for real before it was published.",
   "owner": {
     "name": "Hadi Beigi"
   },
@@ -18,7 +18,7 @@
     {
       "name": "correction-to-skill",
       "source": "./skills/correction-to-skill",
-      "description": "Turn each correction into a dated rule in the file that caused the mistake."
+      "description": "Turn each correction into a dated rule, saved once you approve the wording."
     },
     {
       "name": "review-gate",

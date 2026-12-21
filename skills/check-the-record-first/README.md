@@ -12,11 +12,4 @@ Claude searches your own notes and files before it states a fact about your life
 
 No sample data needed: it searches the notes folder you name.
 
-## Install
-
-```
-/plugin marketplace add hgbeigi/claude-tools
-/plugin install check-the-record-first@hgbeigi-tools
-```
-
 Privacy: nothing is collected or sent anywhere. See [PRIVACY.md](../../PRIVACY.md).

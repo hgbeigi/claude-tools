@@ -1,6 +1,6 @@
 # Correction to skill
 
-When you correct Claude, the correction becomes a dated rule in the skill, agent or instruction file that caused the mistake, in the same session, and Claude says where it went.
+When you correct Claude, it writes the correction as a dated rule, shows you the exact text and the file it belongs in, and saves it there once you say yes.
 
 ## Try it
 
@@ -10,13 +10,6 @@ When you correct Claude, the correction becomes a dated rule in the skill, agent
 
 ## Sample data
 
-No sample data needed: it works on your own instruction files.
-
-## Install
-
-```
-/plugin marketplace add hgbeigi/claude-tools
-/plugin install correction-to-skill@hgbeigi-tools
-```
+No sample data needed: it works on the instruction files in your own project. Nothing is changed before you approve the wording.
 
 Privacy: nothing is collected or sent anywhere. See [PRIVACY.md](../../PRIVACY.md).

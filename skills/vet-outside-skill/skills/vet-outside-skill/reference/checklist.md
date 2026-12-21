@@ -12,9 +12,9 @@ _Answer every line in the verdict._
 
 - Network: every address it calls, and why.
 - Files: every path it reads or writes outside its own folder.
-- Commands: every shell, subprocess or eval call, and what it runs.
-- Credentials: does it read tokens, cookies, keychains, `.ssh`, `.aws`, browser profiles or password stores?
-- Claude itself: does it change settings, hooks, permissions, CLAUDE.md or memory, or carry text telling the model to hide something from the user?
+- Programs: every place it starts another program or runs text as code, and what that does.
+- Credentials: does it read saved passwords, cookies, keys, or a browser's stored sign-ins?
+- Claude itself: does it change Claude's configuration, permissions, automatic steps, standing instructions or memory, or carry text that asks the model to keep something from the user?
 - Money and identity: does it log in to, or fill forms on, a bank, card, insurer or government site? Reject if yes.
 
 ## What it does

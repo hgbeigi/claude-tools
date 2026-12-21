@@ -1,7 +1,7 @@
 {
   "name": "correction-to-skill",
-  "version": "0.1.0",
-  "description": "When you correct Claude, the correction becomes a dated rule in the skill or instruction file that caused the mistake, so the next session does not repeat it.",
+  "version": "0.1.1",
+  "description": "When you correct Claude, it drafts a dated rule for the project file that caused the mistake, shows you the exact text, and saves it only after you say yes.",
   "author": {
     "name": "Hadi Beigi"
   },
