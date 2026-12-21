@@ -30,6 +30,16 @@ A Claude Code hook runs by itself at a set moment, so it holds where a written r
 | [unpushed-reminder](hooks/unpushed-reminder) | Reminds you of git commits that exist only on this computer, at most once an hour. |
 | [weekday-date-check](hooks/weekday-date-check) | Flags a weekday that does not match its date in a draft, such as Monday 18 November when the 18th is a Wednesday. |
 
+## Mods
+
+A mod changes the Claude Code app itself. These add a pane, a log and a check. They read and write on your computer only.
+
+| Mod | What it does |
+|---|---|
+| [session-files](mods/session-files) | A pane for the Claude Code app that lists every file this session created or changed, outputs apart from working files, with buttons to open it, open its folder or copy its full path. |
+| [session-log](mods/session-log) | Writes one line per Claude Code session to a monthly log on your computer: when, where, the first prompt and the files changed. |
+| [tab-check](mods/tab-check) | Warns once, at the end of a turn, when Claude opened browser tabs it has not closed. It never blocks. |
+
 ## Tools
 
 | Tool | What it does |
@@ -47,7 +57,7 @@ A standard is a set of written rules for how Claude writes and works. Each one i
 
 ## Coming next
 
-Mods for the Claude Code app (`mods/`) and more standalone tools (`tools/`). Each folder fills as items are cleaned up and tested.
+More mods (`mods/`) and standalone tools (`tools/`), added as each one is cleaned up and tested.
 
 ## Install
 

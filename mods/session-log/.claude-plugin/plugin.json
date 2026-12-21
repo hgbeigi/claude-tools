@@ -1,0 +1,21 @@
+{
+  "name": "session-log",
+  "version": "0.1.0",
+  "description": "Writes one line per Claude Code session to a monthly log on your computer: when, where, the first prompt and the files changed.",
+  "author": {
+    "name": "Hadi Beigi"
+  },
+  "license": "MIT",
+  "keywords": [
+    "mods",
+    "log",
+    "history",
+    "sessions"
+  ],
+  "homepage": "https://github.com/hgbeigi/claude-tools/tree/main/mods/session-log",
+  "repository": "https://github.com/hgbeigi/claude-tools",
+  "documentationUrl": "https://github.com/hgbeigi/claude-tools/blob/main/mods/session-log/README.md",
+  "supportUrl": "https://github.com/hgbeigi/claude-tools/issues",
+  "privacyPolicyUrl": "https://github.com/hgbeigi/claude-tools/blob/main/PRIVACY.md",
+  "types": "./types/index.d.ts"
+}

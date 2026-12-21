@@ -89,6 +89,21 @@
       "name": "reader-and-browser",
       "source": "./standards/reader-and-browser",
       "description": "Short answers in whole plain sentences, and browser habits: close your tabs, stop before a click that cannot be undone."
+    },
+    {
+      "name": "session-files",
+      "source": "./mods/session-files",
+      "description": "A pane for the Claude Code app that lists every file this session created or changed, outputs apart from working files, with buttons to open it, open its folder or copy its full path."
+    },
+    {
+      "name": "session-log",
+      "source": "./mods/session-log",
+      "description": "Writes one line per Claude Code session to a monthly log on your computer: when, where, the first prompt and the files changed."
+    },
+    {
+      "name": "tab-check",
+      "source": "./mods/tab-check",
+      "description": "Warns once, at the end of a turn, when Claude opened browser tabs it has not closed. It never blocks."
     }
   ]
 }

@@ -1,0 +1,21 @@
+{
+  "name": "session-files",
+  "version": "0.1.0",
+  "description": "A pane for the Claude Code app that lists every file this session created or changed, outputs apart from working files, with buttons to open it, open its folder or copy its full path.",
+  "author": {
+    "name": "Hadi Beigi"
+  },
+  "license": "MIT",
+  "keywords": [
+    "mods",
+    "files",
+    "pane",
+    "outputs"
+  ],
+  "homepage": "https://github.com/hgbeigi/claude-tools/tree/main/mods/session-files",
+  "repository": "https://github.com/hgbeigi/claude-tools",
+  "documentationUrl": "https://github.com/hgbeigi/claude-tools/blob/main/mods/session-files/README.md",
+  "supportUrl": "https://github.com/hgbeigi/claude-tools/issues",
+  "privacyPolicyUrl": "https://github.com/hgbeigi/claude-tools/blob/main/PRIVACY.md",
+  "types": "./types/index.d.ts"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "tab-check",
+  "version": "0.1.0",
+  "description": "Warns once, at the end of a turn, when Claude opened browser tabs it has not closed. It never blocks.",
+  "author": {
+    "name": "Hadi Beigi"
+  },
+  "license": "MIT",
+  "keywords": [
+    "mods",
+    "browser",
+    "tabs",
+    "cleanup"
+  ],
+  "homepage": "https://github.com/hgbeigi/claude-tools/tree/main/mods/tab-check",
+  "repository": "https://github.com/hgbeigi/claude-tools",
+  "documentationUrl": "https://github.com/hgbeigi/claude-tools/blob/main/mods/tab-check/README.md",
+  "supportUrl": "https://github.com/hgbeigi/claude-tools/issues",
+  "privacyPolicyUrl": "https://github.com/hgbeigi/claude-tools/blob/main/PRIVACY.md",
+  "types": "./types/index.d.ts"
+}
