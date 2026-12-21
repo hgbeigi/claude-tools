@@ -1,0 +1,20 @@
+{
+  "name": "docs-to-markdown",
+  "version": "0.1.0",
+  "description": "Converts PDF, Word, Excel, HTML and image files to markdown next to the original, and says which pages were read by text recognition.",
+  "author": {
+    "name": "Hadi Beigi"
+  },
+  "license": "MIT",
+  "keywords": [
+    "pdf",
+    "markdown",
+    "ocr",
+    "documents"
+  ],
+  "homepage": "https://github.com/hgbeigi/claude-tools/tree/main/skills/docs-to-markdown",
+  "repository": "https://github.com/hgbeigi/claude-tools",
+  "documentationUrl": "https://github.com/hgbeigi/claude-tools/blob/main/skills/docs-to-markdown/README.md",
+  "supportUrl": "https://github.com/hgbeigi/claude-tools/issues",
+  "privacyPolicyUrl": "https://github.com/hgbeigi/claude-tools/blob/main/PRIVACY.md"
+}

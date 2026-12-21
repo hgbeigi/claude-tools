@@ -16,6 +16,10 @@ I manage civil engineering projects and build apps and tools with AI, for work a
 | [session-close](skills/session-close) | Ends a session with notes and a handoff, so the next session picks up without reading the old one. |
 | [check-the-record-first](skills/check-the-record-first) | Claude searches your own files before it tells you a fact or asks you a question. |
 | [known-limits](skills/known-limits) | One list of what your tools cannot do and the route that works, read before anyone says "impossible". |
+| [due-dates](skills/due-dates) | Lists what is overdue, due in 30 days and due in 90 days from the dates in your own markdown notes, and shows the items that have no date yet. |
+| [plan-auditor](skills/plan-auditor) | A separate helper recomputes every figure in a plan, checks every rule against the official page, and returns CONFIRMED, WRONG or NOT VERIFIABLE for each claim. It edits nothing. |
+| [sourced-research](skills/sourced-research) | Turns a question into a dated report: the answer first, a source beside every claim, and a date to check it again. |
+| [docs-to-markdown](skills/docs-to-markdown) | Converts PDF, Word, Excel, HTML and image files to markdown beside the original, and says how each page was read. |
 
 ## Hooks
 
@@ -70,7 +74,7 @@ In Claude Code:
 
 Or copy one skill folder (for example `skills/subscription-audit/skills/subscription-audit`) into your own `.claude/skills/`.
 
-The scripts need Python 3.8 or later and use only its standard library.
+The scripts need Python 3.8 or later and its standard library. Only docs-to-markdown needs more: `pymupdf` for PDF and `openpyxl` for Excel.
 
 ## What these skills do not do
 

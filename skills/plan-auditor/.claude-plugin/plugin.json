@@ -1,0 +1,20 @@
+{
+  "name": "plan-auditor",
+  "version": "0.1.0",
+  "description": "A separate helper recomputes every figure in a plan with a script and checks every rule against the official page, with one verdict per claim. It edits nothing.",
+  "author": {
+    "name": "Hadi Beigi"
+  },
+  "license": "MIT",
+  "keywords": [
+    "audit",
+    "review",
+    "planning",
+    "fact-check"
+  ],
+  "homepage": "https://github.com/hgbeigi/claude-tools/tree/main/skills/plan-auditor",
+  "repository": "https://github.com/hgbeigi/claude-tools",
+  "documentationUrl": "https://github.com/hgbeigi/claude-tools/blob/main/skills/plan-auditor/README.md",
+  "supportUrl": "https://github.com/hgbeigi/claude-tools/issues",
+  "privacyPolicyUrl": "https://github.com/hgbeigi/claude-tools/blob/main/PRIVACY.md"
+}

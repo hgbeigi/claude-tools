@@ -1,0 +1,20 @@
+{
+  "name": "sourced-research",
+  "version": "0.1.0",
+  "description": "Turns a question into a dated report with a source beside every claim, what the sources disagree on, and a date to check it again.",
+  "author": {
+    "name": "Hadi Beigi"
+  },
+  "license": "MIT",
+  "keywords": [
+    "research",
+    "sources",
+    "reports",
+    "fact-check"
+  ],
+  "homepage": "https://github.com/hgbeigi/claude-tools/tree/main/skills/sourced-research",
+  "repository": "https://github.com/hgbeigi/claude-tools",
+  "documentationUrl": "https://github.com/hgbeigi/claude-tools/blob/main/skills/sourced-research/README.md",
+  "supportUrl": "https://github.com/hgbeigi/claude-tools/issues",
+  "privacyPolicyUrl": "https://github.com/hgbeigi/claude-tools/blob/main/PRIVACY.md"
+}

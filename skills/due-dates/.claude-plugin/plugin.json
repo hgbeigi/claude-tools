@@ -1,0 +1,20 @@
+{
+  "name": "due-dates",
+  "version": "0.1.0",
+  "description": "Lists what is overdue, due in 30 days and due in 90 days from the dates in your own markdown notes, and shows the items that have no date yet.",
+  "author": {
+    "name": "Hadi Beigi"
+  },
+  "license": "MIT",
+  "keywords": [
+    "deadlines",
+    "renewals",
+    "household",
+    "markdown"
+  ],
+  "homepage": "https://github.com/hgbeigi/claude-tools/tree/main/skills/due-dates",
+  "repository": "https://github.com/hgbeigi/claude-tools",
+  "documentationUrl": "https://github.com/hgbeigi/claude-tools/blob/main/skills/due-dates/README.md",
+  "supportUrl": "https://github.com/hgbeigi/claude-tools/issues",
+  "privacyPolicyUrl": "https://github.com/hgbeigi/claude-tools/blob/main/PRIVACY.md"
+}

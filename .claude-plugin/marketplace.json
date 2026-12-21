@@ -104,6 +104,26 @@
       "name": "tab-check",
       "source": "./mods/tab-check",
       "description": "Warns once, at the end of a turn, when Claude opened browser tabs it has not closed. It never blocks."
+    },
+    {
+      "name": "due-dates",
+      "source": "./skills/due-dates",
+      "description": "What is due, worked out from the dates in your own markdown notes. Shows the items with no date too."
+    },
+    {
+      "name": "plan-auditor",
+      "source": "./skills/plan-auditor",
+      "description": "A helper that recomputes every figure in a plan and checks every rule it rests on. Three verdicts, no edits."
+    },
+    {
+      "name": "sourced-research",
+      "source": "./skills/sourced-research",
+      "description": "A question becomes a dated report: the answer first, a source beside every claim, a date to check it again."
+    },
+    {
+      "name": "docs-to-markdown",
+      "source": "./skills/docs-to-markdown",
+      "description": "PDF, Word, Excel, HTML and scans to markdown, with the reading method named for every page."
     }
   ]
 }
