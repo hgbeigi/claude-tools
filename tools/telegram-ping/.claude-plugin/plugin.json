@@ -1,0 +1,20 @@
+{
+  "name": "telegram-ping",
+  "version": "0.1.0",
+  "description": "Sends a short message from a scheduled or unattended Claude Code run to your own Telegram bot chat, and says plainly whether Telegram confirmed it.",
+  "author": {
+    "name": "Hadi Beigi"
+  },
+  "license": "MIT",
+  "keywords": [
+    "telegram",
+    "notification",
+    "scheduled-tasks",
+    "phone"
+  ],
+  "homepage": "https://github.com/hgbeigi/claude-tools/tree/main/tools/telegram-ping",
+  "repository": "https://github.com/hgbeigi/claude-tools",
+  "documentationUrl": "https://github.com/hgbeigi/claude-tools/blob/main/tools/telegram-ping/README.md",
+  "supportUrl": "https://github.com/hgbeigi/claude-tools/issues",
+  "privacyPolicyUrl": "https://github.com/hgbeigi/claude-tools/blob/main/PRIVACY.md"
+}

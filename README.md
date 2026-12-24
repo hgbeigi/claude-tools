@@ -49,6 +49,8 @@ A mod changes the Claude Code app itself. These add a pane, a log and a check. T
 | Tool | What it does |
 |---|---|
 | [skill-trigger-test](tools/skill-trigger-test) | Tests whether a Claude skill's description would make it load, against saved requests or the words you really type. |
+| [session-backup](tools/session-backup) | Backs up your Claude Code session history to a folder you choose: every transcript, helper-agent transcript, saved tool output and memory note, with an index of sessions by title and first prompt. It never deletes from the backup. |
+| [telegram-ping](tools/telegram-ping) | Sends a message to your phone from a scheduled or unattended Claude Code run, through your own Telegram bot, and says plainly whether it was delivered. |
 
 ## Standards
 
@@ -78,7 +80,7 @@ The scripts need Python 3.8 or later and its standard library. Only docs-to-mark
 
 ## What these skills do not do
 
-- They send nothing to the author. Session Close pushes a commit to your own remote, and the research and plan tools read web pages through Claude. The rest work on files on your computer.
+- They send nothing to the author. Session Close pushes a commit to your own remote, the research and plan tools read web pages through Claude, and telegram-ping sends the message you give it to Telegram. The rest work on files on your computer.
 - They never log in to a bank or fill in a form.
 - They are not financial, legal or security advice. Check what they find against your own statements.
 

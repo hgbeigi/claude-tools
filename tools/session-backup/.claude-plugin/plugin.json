@@ -1,0 +1,20 @@
+{
+  "name": "session-backup",
+  "version": "0.1.0",
+  "description": "Copies your Claude Code session transcripts, helper-agent transcripts, saved tool output and memory notes to a folder you choose, and writes an index of every session. It never deletes from the backup.",
+  "author": {
+    "name": "Hadi Beigi"
+  },
+  "license": "MIT",
+  "keywords": [
+    "backup",
+    "transcripts",
+    "memory",
+    "sessions"
+  ],
+  "homepage": "https://github.com/hgbeigi/claude-tools/tree/main/tools/session-backup",
+  "repository": "https://github.com/hgbeigi/claude-tools",
+  "documentationUrl": "https://github.com/hgbeigi/claude-tools/blob/main/tools/session-backup/README.md",
+  "supportUrl": "https://github.com/hgbeigi/claude-tools/issues",
+  "privacyPolicyUrl": "https://github.com/hgbeigi/claude-tools/blob/main/PRIVACY.md"
+}

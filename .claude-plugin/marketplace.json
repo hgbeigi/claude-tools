@@ -124,6 +124,16 @@
       "name": "docs-to-markdown",
       "source": "./skills/docs-to-markdown",
       "description": "PDF, Word, Excel, HTML and scans to markdown, with the reading method named for every page."
+    },
+    {
+      "name": "session-backup",
+      "source": "./tools/session-backup",
+      "description": "Copies every Claude Code transcript, helper-agent transcript, saved tool output and memory note to a folder you choose, with an index of sessions."
+    },
+    {
+      "name": "telegram-ping",
+      "source": "./tools/telegram-ping",
+      "description": "A scheduled or unattended run sends one message to your phone through your own Telegram bot, and says whether it was delivered."
     }
   ]
 }
