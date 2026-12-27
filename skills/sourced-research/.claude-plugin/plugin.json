@@ -1,10 +1,9 @@
 {
   "name": "sourced-research",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Turns a question into a dated report with a source beside every claim, what the sources disagree on, and a date to check it again.",
   "author": {
-    "name": "Hadi Beigi",
-    "url": "https://x.com/hgbeigi"
+    "name": "Hadi Beigi"
   },
   "license": "MIT",
   "keywords": [

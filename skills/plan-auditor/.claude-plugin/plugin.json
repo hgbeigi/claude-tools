@@ -1,10 +1,9 @@
 {
   "name": "plan-auditor",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "A separate helper recomputes every figure in a plan with a script and checks every rule against the official page, with one verdict per claim. It edits nothing.",
   "author": {
-    "name": "Hadi Beigi",
-    "url": "https://x.com/hgbeigi"
+    "name": "Hadi Beigi"
   },
   "license": "MIT",
   "keywords": [
