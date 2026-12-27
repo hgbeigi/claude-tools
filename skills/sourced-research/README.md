@@ -15,5 +15,3 @@ It writes the file from the first finding, not at the end. I learned that after 
 It needs web access. Some sites refuse automated readers; the report names them. A date to check again is a judgment, not a guarantee, so for a binding answer open the source yourself.
 
 Privacy: the skill itself collects nothing. The research opens public web pages.
-
-New tools and updates from the author are posted on [X](https://x.com/hgbeigi).

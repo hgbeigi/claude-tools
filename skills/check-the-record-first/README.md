@@ -13,5 +13,3 @@ Claude searches your own notes and files before it states a fact about your life
 No sample data needed: it searches the notes folder you name.
 
 Privacy: nothing is collected or sent anywhere. See [PRIVACY.md](../../PRIVACY.md).
-
-New tools and updates from the author are posted on [X](https://x.com/hgbeigi).

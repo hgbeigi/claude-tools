@@ -20,5 +20,3 @@ Read-only, local, no login. Reads the bank and card CSV exports you download you
 ```
 
 Privacy: nothing is collected or sent anywhere. See [PRIVACY.md](../../PRIVACY.md).
-
-New tools and updates from the author are posted on [X](https://x.com/hgbeigi).

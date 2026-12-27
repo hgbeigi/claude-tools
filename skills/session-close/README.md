@@ -22,5 +22,3 @@ If you do not want the commit or the push, say so when you ask it to close.
 No sample data needed: it works on the session you are in.
 
 Privacy: the author collects nothing. The only thing that leaves your computer is the commit pushed to your own remote. See [PRIVACY.md](../../PRIVACY.md).
-
-New tools and updates from the author are posted on [X](https://x.com/hgbeigi).

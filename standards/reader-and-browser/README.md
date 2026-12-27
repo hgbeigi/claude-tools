@@ -24,5 +24,3 @@ Many "be concise" rules make a model drop words: "Fixed bug, tests pass." A read
 - It does not sign in anywhere, and it never types a password or a card number.
 
 Privacy: nothing is collected or sent anywhere. See [PRIVACY.md](../../PRIVACY.md).
-
-New tools and updates from the author are posted on [X](https://x.com/hgbeigi).

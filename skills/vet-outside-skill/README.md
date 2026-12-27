@@ -13,5 +13,3 @@ Before you install someone else's skill, plugin, MCP server or script: a pattern
 Try it on this repository itself. The scan flags a few MEDIUM and LOW lines: web addresses in the manifests, the audit script writing its output file, and rules that mention logins only to forbid them. The full read then shows each one is harmless. That is what a normal result looks like: the scan points at lines, and the reading decides.
 
 Privacy: nothing is collected or sent anywhere. See [PRIVACY.md](../../PRIVACY.md).
-
-New tools and updates from the author are posted on [X](https://x.com/hgbeigi).

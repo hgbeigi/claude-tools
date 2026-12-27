@@ -4,6 +4,8 @@ Free Claude Code skills and plugins for household paperwork and for working well
 
 I manage civil engineering projects and build apps and tools with AI, for work and for my own projects. These are the skills, hooks, mods and small tools I made for my own use of Claude Code. I used each one for real before I cleaned it up for anyone to use, and more come out as they are ready.
 
+New tools and updates from the author are posted on [X](https://x.com/hgbeigi).
+
 ## Skills
 
 | Skill | What it does |
