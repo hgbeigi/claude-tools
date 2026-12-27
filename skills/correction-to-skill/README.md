@@ -13,3 +13,5 @@ When you correct Claude, it writes the correction as a dated rule, shows you the
 No sample data needed: it works on the instruction files in your own project. Nothing is changed before you approve the wording.
 
 Privacy: nothing is collected or sent anywhere. See [PRIVACY.md](../../PRIVACY.md).
+
+New tools and updates from the author are posted on [X](https://x.com/hgbeigi).

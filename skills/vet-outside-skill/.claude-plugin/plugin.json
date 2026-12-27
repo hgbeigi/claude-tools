@@ -1,9 +1,10 @@
 {
   "name": "vet-outside-skill",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Checks someone else's skill, plugin, MCP server or script before you install it: a pattern scan that never runs the code, a full-read checklist, and a written adopt, rebuild or reject verdict.",
   "author": {
-    "name": "Hadi Beigi"
+    "name": "Hadi Beigi",
+    "url": "https://x.com/hgbeigi"
   },
   "license": "MIT",
   "keywords": [

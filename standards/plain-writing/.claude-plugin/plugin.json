@@ -1,9 +1,10 @@
 {
   "name": "plain-writing",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "A writing standard for Claude: the habits that make text read as machine-written, in five layers, with the plain replacement for each. Checked before Claude writes or edits an email, a post or a report.",
   "author": {
-    "name": "Hadi Beigi"
+    "name": "Hadi Beigi",
+    "url": "https://x.com/hgbeigi"
   },
   "license": "MIT",
   "keywords": [

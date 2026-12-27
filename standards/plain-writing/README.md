@@ -24,3 +24,5 @@ It comes in two forms. The skill loads when you ask for a rewrite or a check. Th
 The list grew from one person's corrections to model-written drafts. Several pattern names overlap with Wikipedia's public guide "Wikipedia:Signs of AI writing", which is credited in `reference/patterns.md` and is worth reading in full. The wording and examples here are our own.
 
 Privacy: nothing is collected or sent anywhere. See [PRIVACY.md](../../PRIVACY.md).
+
+New tools and updates from the author are posted on [X](https://x.com/hgbeigi).

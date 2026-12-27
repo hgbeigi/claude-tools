@@ -1,9 +1,10 @@
 {
   "name": "known-limits",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "A register of what your tools cannot do and the route that works instead, read before Claude says \"impossible\", so nothing is retried blindly and nothing is given up after one look.",
   "author": {
-    "name": "Hadi Beigi"
+    "name": "Hadi Beigi",
+    "url": "https://x.com/hgbeigi"
   },
   "license": "MIT",
   "keywords": [

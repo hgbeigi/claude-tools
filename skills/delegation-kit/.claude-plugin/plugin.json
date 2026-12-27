@@ -1,9 +1,10 @@
 {
   "name": "delegation-kit",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "How to brief a helper agent so it can finish without coming back to ask, and how it hands back a report you can trust without redoing the work.",
   "author": {
-    "name": "Hadi Beigi"
+    "name": "Hadi Beigi",
+    "url": "https://x.com/hgbeigi"
   },
   "license": "MIT",
   "keywords": [

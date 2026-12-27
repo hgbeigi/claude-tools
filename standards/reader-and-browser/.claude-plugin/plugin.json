@@ -1,9 +1,10 @@
 {
   "name": "reader-and-browser",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "House rules for Claude: short answers in whole plain sentences for a busy, non-technical or second-language reader, and browser habits (read without asking, close your tabs, stop before a click that cannot be undone).",
   "author": {
-    "name": "Hadi Beigi"
+    "name": "Hadi Beigi",
+    "url": "https://x.com/hgbeigi"
   },
   "license": "MIT",
   "keywords": [

@@ -19,3 +19,5 @@ I made it after a payment in one of my own plans came out too low. The sum was r
 It opens public pages to check rules, so it needs web access for that part. A figure behind a sign-in comes back as NOT VERIFIABLE. It costs a full helper run, so use it when a decision rests on the numbers. It is not financial, tax or legal advice.
 
 Privacy: the plugin itself collects nothing. The rule checks open public web pages.
+
+New tools and updates from the author are posted on [X](https://x.com/hgbeigi).

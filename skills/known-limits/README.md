@@ -13,3 +13,5 @@ One register of what your tools cannot do and the route that works instead, read
 No sample data needed: the register starts empty and grows with your own findings.
 
 Privacy: nothing is collected or sent anywhere. See [PRIVACY.md](../../PRIVACY.md).
+
+New tools and updates from the author are posted on [X](https://x.com/hgbeigi).
